@@ -1,0 +1,70 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    height: 100vh;
+    background: linear-gradient(
+        rgb(28, 56, 215),
+        rgb(56, 30, 172)
+    )0 100% no-repeat;
+    background-size: 100% 50%;  
+}
+.container{
+    width: 400px;
+    padding: 50px;
+    position: absolute;
+    transform: translate(-50% , -50%);
+    top: 50%;
+    left: 50%;
+    background-color: white;
+    box-shadow: 3px 3px 10px 1px rgb(57, 57, 57);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.dice-wrapper{
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+p{
+    font-size: 16px;
+    margin: 30px 0px;
+    font-weight: 500;
+
+}
+
+button{
+    background-color: blue;
+    border: none;
+    outline: none;
+    color: white;
+    padding: 15px 0;
+    width: 150px;
+    letter-spacing: 1px;
+    border-radius: 5px;
+}
+
+.snake{
+    animation: snake 0.5s infinite;
+}
+
+@keyframes snake{
+    0%{
+        transform: rotate(8deg);
+    }
+    50%{
+        transform: rotate(-8deg);
+    }
+    100%{
+        transform: rotate(8deg);
+    }
+}

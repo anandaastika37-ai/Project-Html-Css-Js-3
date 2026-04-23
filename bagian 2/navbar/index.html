@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <nav class="container">
+        <div class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-basket-shopping"></i>
+            <h1>TheNavbar</h1>
+        </div>
+        <div class="search" id="search">
+            <input type="text" placeholder="search" >
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <div class="navbar-item">
+            <ul>
+                <li><i class="fa-solid fa-house-chimney"></i>Home</li>
+                <li><i class="fa-solid fa-store"></i>About</li>
+                <li><i class="fa-solid fa-chart-line"></i>Activity<i class="fa-solid fa-angle-down a" id="BTNact"></i></li>
+                <li><i class="fa-solid fa-box-open"></i>product<i class="fa-solid fa-angle-down p" id="BTNproduct"></i></li>
+                <li><i class="fa-solid fa-phone"></i>contact</li>
+            </ul>
+            <div class="box">
+            <div class="box-option-act">
+                <ul>
+                    <li><i class="fa-solid fa-plane"></i>Travel</li>
+                    <li><i class="fa-solid fa-music"></i>Music</li>
+                    <li><i class="fa-solid fa-film"></i>Film</li>
+                </ul>
+            </div>
+            <div class="box-option-product">
+                <ul>
+                    <li><i class="fa-solid fa-shirt"></i>Fasion</li>
+                    <li><i class="fa-solid fa-pizza-slice"></i>Food</li>
+                    <li><i class="fa-solid fa-couch"></i>Furniture</li>
+                    <li><i class="fa-solid fa-car-side"></i>Transport</li>
+                </ul>
+            </div>
+            </div>
+        </div>
+        <div class="togle" id="toggleContainer">
+            <div class="circle" id="toggle">
+                <i class="fa-solid fa-sun"></i>
+                <!-- <i class="fa-solid fa-moon"></i> -->
+            </div>
+        </div>
+        <div class="humburger-menu" id="menu">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        </div>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>

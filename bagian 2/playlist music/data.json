@@ -1,0 +1,178 @@
+{
+  "musik": [
+    {
+      "judul": "Set Fire to the Rain",
+      "artis": "Adele",
+      "file": "music/Adele - Set Fire to the Rain.mp3",
+      "thum" : "adele.jpg"
+    },
+    {
+      "judul": "Birds of a Feather",
+      "artis": "Billie Eilish",
+      "file": "music/birds-of-a-feather.mp3",
+      "thum" : "birds-feather.jpg"
+    },
+    {
+      "judul": "Risk It All",
+      "artis": "Bruno Mars",
+      "file": "music/Bruno Mars - Risk It All Official Music Video.mp3",
+      "thum" : "bruno-mars.jpg"
+    },
+    {
+      "judul": "That's What I Like",
+      "artis": "Bruno Mars",
+      "file": "music/Bruno Mars - That’s What I Like Official Music Video.mp3",
+      "thum" : "bruno-mars.jpg"
+    },
+    {
+      "judul": "Leave the Door Open",
+      "artis": "Bruno Mars, Anderson .Paak, Silk Sonic",
+      "file": "music/Bruno Mars, Anderson .Paak, Silk Sonic - Leave the Door Open Official Video.mp3",
+      "thum" : "bruno-mars.jpg"
+    },
+    {
+      "judul": "Light Switch",
+      "artis": "Charlie Puth",
+      "file": "music/Charlie Puth - Light Switch Official Music Video.mp3",
+      "thum" : "charlli-puth.jpg"
+    },
+    {
+      "judul": "We Don't Talk Anymore",
+      "artis": "Charlie Puth ft. Selena Gomez",
+      "file": "music/Charlie Puth - We Don t Talk Anymore (feat. Selena Gomez) Official Video.mp3",
+      "thum" : "charlli-puth.jpg"
+    },
+    {
+      "judul": "Symphony",
+      "artis": "Clean Bandit ft. Zara Larsson",
+      "file": "music/Clean Bandit - Symphony (feat. Zara Larsson) Official Video.mp3",
+      "thum" : "clean-bandit.jpg"
+    },
+    {
+      "judul": "I'm The One",
+      "artis": "DJ Khaled ft. Justin Bieber, Quavo, Chance The Rapper, Lil Wayne",
+      "file": "music/DJ Khaled - I m The One ft. Justin Bieber, Quavo, Chance the Rapper, Lil Wayne.mp3",
+      "thum" : "dj-khaled.jpg"
+    },
+    {
+      "judul": "Let Me Love You",
+      "artis": "DJ Snake ft. Justin Bieber",
+      "file": "music/DJ Snake - Let Me Love You ft. Justin Bieber.mp3",
+      "thum" : "dj-snake.jpg"
+    },
+    {
+      "judul": "Still D.R.E",
+      "artis": "Dr. Dre ft. Snoop Dogg",
+      "file": "music/Dr. Dre - Still D.R.E. ft. Snoop Dogg.mp3",
+      "thum" : "still-dre.jpg"
+    },
+    {
+      "judul": "God's Plan",
+      "artis": "Drake",
+      "file": "music/gods-plan.mp3",
+      "thum" : "drake.jpg"
+    },
+    {
+      "judul": "HUMBLE",
+      "artis": "Kendrick Lamar",
+      "file": "music/Kendrick Lamar - HUMBLE.mp3",
+      "thum" : "kedrick-lamar.jpg"
+    },
+    {
+      "judul": "Money Trees",
+      "artis": "Kendrick Lamar ft. Jay Rock",
+      "file": "music/Kendrick Lamar - Money Trees (feat. Jay Rock).mp3",
+      "thum" : "kedrick-lamar.jpg"
+    },
+    {
+      "judul": "Love in the Dark",
+      "artis": "Adele",
+      "file": "music/love-in-the-dark.mp3",
+      "thum" : "adele.jpg"
+    },
+    {
+      "judul": "Girls Like You",
+      "artis": "Maroon 5 ft. Cardi B",
+      "file": "music/Maroon 5 - Girls Like You ft. Cardi B (Official Music Video).mp3",
+      "thum" : "maroon5.jpg"
+    },
+    {
+      "judul": "Sugar",
+      "artis": "Maroon 5",
+      "file": "music/Maroon 5 - Sugar (Official Music Video).mp3",
+      "thum" : "maroon5.jpg"
+    },
+    {
+      "judul": "La La La",
+      "artis": "Naughty Boy ft. Sam Smith",
+      "file": "music/Naughty Boy - La la la ft. Sam Smith (Official Video).mp3",
+      "thum" : "lalala.jpg"
+    },
+    {
+      "judul": "Old Town Road",
+      "artis": "Lil Nas X",
+      "file": "music/old-town-road.mp3",
+      "thum" : "lilnasx.jpg"
+    },
+    {
+      "judul": "Reminder",
+      "artis": "The Weeknd",
+      "file": "music/remider.mp3",
+      "thum" : "the-weeknd.jpg"
+    },
+    {
+      "judul": "Too Good At Goodbyes",
+      "artis": "Sam Smith",
+      "file": "music/Sam Smith - Too Good At Goodbyes.mp3",
+      "thum" : "samsmit.jpg"
+    },
+    {
+      "judul": "Eenie Meenie",
+      "artis": "Sean Kingston, Justin Bieber",
+      "file": "music/Sean Kingston, Justin Bieber - Eenie Meenie (Official Video).mp3",
+      "thum" : "justin-bieber.jpg"
+    },
+    {
+      "judul": "Young, Wild and Free",
+      "artis": "Snoop Dogg, Wiz Khalifa ft. Bruno Mars",
+      "file": "music/Snoop Dogg Wiz Khalifa - Young, Wild and Free ft. Bruno Mars Official Video.mp3",
+      "thum" : "snopdog.jpg"
+    },
+    {
+      "judul": "Talking to the Moon",
+      "artis": "Bruno Mars",
+      "file": "music/talking-to-the-moon.mp3",
+      "thum" : "bruno-mars.jpg"
+    },
+    {
+      "judul": "Blinding Lights",
+      "artis": "The Weeknd",
+      "file": "music/The Weeknd - Blinding Lights (Official Video).mp3",
+      "thum" : "the-weeknd.jpg"
+    },
+    {
+      "judul": "Save Your Tears",
+      "artis": "The Weeknd",
+      "file": "music/The Weeknd - Save Your Tears (Official Music Video).mp3",
+      "thum" : "the-weeknd.jpg"
+    },
+    {
+      "judul": "Timeless",
+      "artis": "The Weeknd",
+      "file": "music/Timeless.mp3",
+      "thum" : "the-weeknd.jpg"
+    },
+    {
+      "judul": "Without Me",
+      "artis": "Eminem",
+      "file": "music/without-me.mp3",
+      "thum" : "eminem.jpg"
+    },
+    {
+      "judul": "See You Again",
+      "artis": "Wiz Khalifa ft. Charlie Puth",
+      "file": "music/Wiz Khalifa - See You Again ft. Charlie Puth Official Video Furious 7 Soundtrack.mp3",
+      "thum" : "wiskhalifa.jpg"
+    }
+  ]
+}

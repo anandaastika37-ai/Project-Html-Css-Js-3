@@ -1,0 +1,413 @@
+{
+    "sains" : [
+        {
+            "pertanyaan": "Apa satuan SI untuk gaya?",
+            "pilihan": {
+            "a": "Joule",
+            "b": "Newton",
+            "c": "Watt",
+            "d": "Pascal"
+            },
+            "jawaban": "b"
+        },
+        {
+            "pertanyaan": "Planet terdekat dengan Matahari adalah?",
+            "pilihan": {
+            "a": "Venus",
+            "b": "Bumi",
+            "c": "Merkurius",
+            "d": "Mars"
+            },
+            "jawaban": "c"
+        },
+        {
+            "pertanyaan": "Air mendidih pada suhu berapa derajat Celsius?",
+            "pilihan": {
+            "a": "90°C",
+            "b": "100°C",
+            "c": "80°C",
+            "d": "120°C"
+            },
+            "jawaban": "b"
+        },
+        {
+            "pertanyaan": "Proses tumbuhan membuat makanan disebut?",
+            "pilihan": {
+            "a": "Respirasi",
+            "b": "Transpirasi",
+            "c": "Fotosintesis",
+            "d": "Fermentasi"
+            },
+            "jawaban": "c"
+        },
+        {
+            "pertanyaan": "Alat untuk mengukur suhu adalah?",
+            "pilihan": {
+            "a": "Barometer",
+            "b": "Termometer",
+            "c": "Higrometer",
+            "d": "Anemometer"
+            },
+            "jawaban": "b"
+        },
+        {
+            "pertanyaan": "Gas yang paling banyak di atmosfer Bumi adalah?",
+            "pilihan": {
+            "a": "Oksigen",
+            "b": "Karbon dioksida",
+            "c": "Nitrogen",
+            "d": "Hidrogen"
+            },
+            "jawaban": "c"
+        },
+        {
+            "pertanyaan": "Bagian sel yang berfungsi sebagai pusat kontrol adalah?",
+            "pilihan": {
+            "a": "Membran sel",
+            "b": "Nukleus",
+            "c": "Mitokondria",
+            "d": "Ribosom"
+            },
+            "jawaban": "b"
+        },
+        {
+            "pertanyaan": "Energi yang dimiliki benda karena geraknya disebut?",
+            "pilihan": {
+            "a": "Energi potensial",
+            "b": "Energi kinetik",
+            "c": "Energi kimia",
+            "d": "Energi panas"
+            },
+            "jawaban": "b"
+        },
+        {
+            "pertanyaan": "Gaya tarik bumi terhadap benda disebut?",
+            "pilihan": {
+            "a": "Magnet",
+            "b": "Gravitasi",
+            "c": "Gesekan",
+            "d": "Dorongan"
+            },
+            "jawaban": "b"
+        },
+        {
+            "pertanyaan": "Organ tubuh manusia yang berfungsi memompa darah adalah?",
+            "pilihan": {
+            "a": "Paru-paru",
+            "b": "Hati",
+            "c": "Jantung",
+            "d": "Ginjal"
+            },
+            "jawaban": "c"
+        }  
+    ],
+    "sejarah" :
+    [
+        {
+            "pertanyaan": "Peristiwa Sumpah Pemuda terjadi pada tanggal?",
+            "pilihan": {
+            "a": "17 Agustus 1945",
+            "b": "28 Oktober 1928",
+            "c": "1 Juni 1945",
+            "d": "20 Mei 1908"
+            },
+            "jawaban": "b"
+        },
+        {
+            "pertanyaan": "Kerajaan Majapahit mencapai puncak kejayaan pada masa pemerintahan?",
+            "pilihan": {
+            "a": "Hayam Wuruk",
+            "b": "Raden Wijaya",
+            "c": "Airlangga",
+            "d": "Ken Arok"
+            },
+            "jawaban": "a"
+        },
+        {
+            "pertanyaan": "Tokoh yang dikenal sebagai Bapak Proklamator Indonesia adalah?",
+            "pilihan": {
+            "a": "Soekarno dan Hatta",
+            "b": "Ki Hajar Dewantara",
+            "c": "Sudirman",
+            "d": "Tan Malaka"
+            },
+            "jawaban": "a"
+        },
+        {
+            "pertanyaan": "Perang Diponegoro berlangsung pada tahun?",
+            "pilihan": {
+            "a": "1800–1805",
+            "b": "1825–1830",
+            "c": "1850–1855",
+            "d": "1900–1905"
+            },
+            "jawaban": "b"
+        },
+        {
+            "pertanyaan": "VOC didirikan pada tahun?",
+            "pilihan": {
+            "a": "1500",
+            "b": "1602",
+            "c": "1700",
+            "d": "1750"
+            },
+            "jawaban": "b"
+        },
+        {
+            "pertanyaan": "Tokoh perempuan yang dikenal memperjuangkan emansipasi wanita di Indonesia adalah?",
+            "pilihan": {
+            "a": "Cut Nyak Dien",
+            "b": "RA Kartini",
+            "c": "Martha Christina Tiahahu",
+            "d": "Dewi Sartika"
+            },
+            "jawaban": "b"
+        },
+        {
+            "pertanyaan": "Konferensi Asia-Afrika pertama kali diselenggarakan di kota?",
+            "pilihan": {
+            "a": "Jakarta",
+            "b": "Bandung",
+            "c": "Yogyakarta",
+            "d": "Surabaya"
+            },
+            "jawaban": "b"
+        },
+        {
+            "pertanyaan": "Sistem tanam paksa (Cultuurstelsel) diperkenalkan oleh?",
+            "pilihan": {
+            "a": "Daendels",
+            "b": "Van den Bosch",
+            "c": "Raffles",
+            "d": "Coen"
+            },
+            "jawaban": "b"
+        },
+        {
+            "pertanyaan": "Peristiwa Rengasdengklok terjadi sebelum?",
+            "pilihan": {
+            "a": "Sumpah Pemuda",
+            "b": "Proklamasi Kemerdekaan",
+            "c": "Perang Diponegoro",
+            "d": "Konferensi Asia-Afrika"
+            },
+            "jawaban": "b"
+        },
+        {
+            "pertanyaan": "Organisasi pergerakan nasional pertama di Indonesia adalah?",
+            "pilihan": {
+            "a": "Sarekat Islam",
+            "b": "Budi Utomo",
+            "c": "Indische Partij",
+            "d": "Perhimpunan Indonesia"
+            },
+            "jawaban": "b"
+        }
+    ],
+    "informatika" : 
+    [
+        {
+            "pertanyaan": "Apa kepanjangan dari CPU?",
+            "pilihan": {
+            "a": "Central Process Unit",
+            "b": "Central Processing Unit",
+            "c": "Computer Personal Unit",
+            "d": "Control Processing Unit"
+            },
+            "jawaban": "b"
+        },
+        {
+            "pertanyaan": "Struktur data yang menggunakan prinsip LIFO adalah?",
+            "pilihan": {
+            "a": "Queue",
+            "b": "Array",
+            "c": "Stack",
+            "d": "Linked List"
+            },
+            "jawaban": "c"
+        },
+        {
+            "pertanyaan": "Bahasa pemrograman yang berjalan di browser adalah?",
+            "pilihan": {
+            "a": "Python",
+            "b": "Java",
+            "c": "C++",
+            "d": "JavaScript"
+            },
+            "jawaban": "d"
+        },
+        {
+            "pertanyaan": "Apa fungsi utama dari sistem operasi?",
+            "pilihan": {
+            "a": "Mengedit gambar",
+            "b": "Mengelola perangkat keras dan perangkat lunak",
+            "c": "Membuat program",
+            "d": "Mengakses internet"
+            },
+            "jawaban": "b"
+        },
+        {
+            "pertanyaan": "Apa kepanjangan dari HTML?",
+            "pilihan": {
+            "a": "Hyperlinks Text Markup Language",
+            "b": "Hyper Text Markup Language",
+            "c": "Home Tool Markup Language",
+            "d": "Hyper Tool Multi Language"
+            },
+            "jawaban": "b"
+        },
+        {
+            "pertanyaan": "Algoritma adalah?",
+            "pilihan": {
+            "a": "Bahasa pemrograman",
+            "b": "Perangkat keras komputer",
+            "c": "Langkah-langkah sistematis untuk menyelesaikan masalah",
+            "d": "Aplikasi komputer"
+            },
+            "jawaban": "c"
+        },
+        {
+            "pertanyaan": "Apa fungsi dari RAM pada komputer?",
+            "pilihan": {
+            "a": "Menyimpan data permanen",
+            "b": "Memproses data",
+            "c": "Menyimpan data sementara",
+            "d": "Menampilkan gambar"
+            },
+            "jawaban": "c"
+        },
+        {
+            "pertanyaan": "Protokol yang digunakan untuk mengirim halaman web adalah?",
+            "pilihan": {
+            "a": "FTP",
+            "b": "SMTP",
+            "c": "HTTP",
+            "d": "SSH"
+            },
+            "jawaban": "c"
+        },
+        {
+            "pertanyaan": "Apa yang dimaksud dengan debugging?",
+            "pilihan": {
+            "a": "Menulis kode program",
+            "b": "Menghapus program",
+            "c": "Mencari dan memperbaiki kesalahan dalam program",
+            "d": "Menjalankan program"
+            },
+            "jawaban": "c"
+        },
+        {
+            "pertanyaan": "Database digunakan untuk?",
+            "pilihan": {
+            "a": "Menggambar desain",
+            "b": "Menyimpan dan mengelola data",
+            "c": "Menjalankan game",
+            "d": "Mengedit video"
+            },
+            "jawaban": "b"
+        }
+    ],
+    "matematika" :
+    [
+        {
+            "pertanyaan": "Hasil dari 12 × 8 - 20 adalah?",
+            "pilihan": {
+            "a": "76",
+            "b": "80",
+            "c": "84",
+            "d": "88"
+            },
+            "jawaban": "a"
+        },
+        {
+            "pertanyaan": "Nilai dari 2^5 + 3^3 adalah?",
+            "pilihan": {
+            "a": "35",
+            "b": "43",
+            "c": "59",
+            "d": "61"
+            },
+            "jawaban": "c"
+        },
+        {
+            "pertanyaan": "Jika x + 5 = 12, maka nilai x adalah?",
+            "pilihan": {
+            "a": "5",
+            "b": "6",
+            "c": "7",
+            "d": "8"
+            },
+            "jawaban": "c"
+        },
+        {
+            "pertanyaan": "Hasil dari √144 adalah?",
+            "pilihan": {
+            "a": "10",
+            "b": "11",
+            "c": "12",
+            "d": "13"
+            },
+            "jawaban": "c"
+        },
+        {
+            "pertanyaan": "Luas persegi dengan sisi 9 cm adalah?",
+            "pilihan": {
+            "a": "72 cm²",
+            "b": "81 cm²",
+            "c": "90 cm²",
+            "d": "99 cm²"
+            },
+            "jawaban": "b"
+        },
+        {
+            "pertanyaan": "Jika 3x = 21, maka nilai x adalah?",
+            "pilihan": {
+            "a": "6",
+            "b": "7",
+            "c": "8",
+            "d": "9"
+            },
+            "jawaban": "b"
+        },
+        {
+            "pertanyaan": "Keliling lingkaran dengan jari-jari 7 cm (π = 22/7) adalah?",
+            "pilihan": {
+            "a": "44 cm",
+            "b": "88 cm",
+            "c": "154 cm",
+            "d": "308 cm"
+            },
+            "jawaban": "a"
+        },
+        {
+            "pertanyaan": "Hasil dari 15 ÷ 3 + 6 × 2 adalah?",
+            "pilihan": {
+            "a": "16",
+            "b": "17",
+            "c": "18",
+            "d": "19"
+            },
+            "jawaban": "b"
+        },
+        {
+            "pertanyaan": "Jika sebuah segitiga memiliki alas 10 cm dan tinggi 8 cm, maka luasnya adalah?",
+            "pilihan": {
+            "a": "40 cm²",
+            "b": "60 cm²",
+            "c": "80 cm²",
+            "d": "100 cm²"
+            },
+            "jawaban": "a"
+        },
+        {
+            "pertanyaan": "Hasil dari 5² × 2 adalah?",
+            "pilihan": {
+            "a": "25",
+            "b": "30",
+            "c": "40",
+            "d": "50"
+            },
+            "jawaban": "d"
+        }
+    ]
+}

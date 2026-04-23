@@ -1,0 +1,113 @@
+{
+    "Member" : 
+    [
+  {
+    "nama": "Andi Pratama",
+    "umur": 24,
+    "negara": "Indonesia",
+    "keahlian": "Web Developer",
+    "email": "andi.pratama24@mail.com",
+    "foto": "https://api.dicebear.com/7.x/adventurer/svg?seed=Andi",
+    "status" : "elit"
+  },
+  {
+    "nama": "Sofia Martinez",
+    "umur": 29,
+    "negara": "Spanyol",
+    "keahlian": "UI/UX Designer",
+    "email": "sofia.martinez29@mail.com",
+    "foto": "https://api.dicebear.com/7.x/adventurer/svg?seed=Sofia",
+    "status" : "VIP"
+  },
+  {
+    "nama": "Liam O'Connor",
+    "umur": 32,
+    "negara": "Irlandia",
+    "keahlian": "Data Analyst",
+    "email": "liam.oconnor32@mail.com",
+    "foto": "https://api.dicebear.com/7.x/adventurer/svg?seed=Liam",
+    "status" : "elit"
+  },
+  {
+    "nama": "Chen Wei",
+    "umur": 27,
+    "negara": "China",
+    "keahlian": "Mobile App Developer",
+    "email": "chen.wei27@mail.com",
+    "foto": "https://api.dicebear.com/7.x/adventurer/svg?seed=Chen",
+    "status" : "VIP"
+  },
+  {
+    "nama": "Aisha Khan",
+    "umur": 26,
+    "negara": "Pakistan",
+    "keahlian": "Digital Marketing",
+    "email": "aisha.khan26@mail.com",
+    "foto": "https://api.dicebear.com/7.x/adventurer/svg?seed=Aisha",
+    "status" : "pro"
+  },
+  {
+    "nama": "Lucas Silva",
+    "umur": 30,
+    "negara": "Brasil",
+    "keahlian": "Backend Developer",
+    "email": "lucas.silva30@mail.com",
+    "foto": "https://api.dicebear.com/7.x/adventurer/svg?seed=Lucas",
+    "status" : "pro"
+  },
+  {
+    "nama": "Emily Johnson",
+    "umur": 28,
+    "negara": "Amerika Serikat",
+    "keahlian": "Graphic Designer",
+    "email": "emily.johnson28@mail.com",
+    "foto": "https://api.dicebear.com/7.x/adventurer/svg?seed=Emily",
+    "status" : "VIP"
+  },
+  {
+    "nama": "Hiroshi Tanaka",
+    "umur": 35,
+    "negara": "Jepang",
+    "keahlian": "Game Developer",
+    "email": "hiroshi.tanaka35@mail.com",
+    "foto" : "https://api.dicebear.com/7.x/adventurer/svg?seed=Hiroshi",
+    "status" : "pro"
+  },
+  {
+    "nama": "Fatima Zahra",
+    "umur": 23,
+    "negara": "Maroko",
+    "keahlian": "Content Writer",
+    "email": "fatima.zahra23@mail.com",
+    "foto": "https://api.dicebear.com/7.x/adventurer/svg?seed=Fatima",
+    "status" : "Common"
+  },
+  {
+    "nama": "Ivan Petrov",
+    "umur": 31,
+    "negara": "Rusia",
+    "keahlian": "Cyber Security",
+    "email": "ivan.petrov31@mail.com",
+    "foto": "https://api.dicebear.com/7.x/adventurer/svg?seed=Ivan",
+    "status" : "VIP"
+  },
+  {
+    "nama": "Daniel Muller",
+    "umur": 34,
+    "negara": "Jerman",
+    "keahlian": "Software Engineer",
+    "email": "daniel.muller34@mail.com",
+    "foto" : "https://api.dicebear.com/7.x/adventurer/svg?seed=Daniel",
+    "status" : "VIP"
+  },
+  {
+    "nama": "Grace Kim",
+    "umur": 25,
+    "negara": "Korea Selatan",
+    "keahlian": "Frontend Developer",
+    "email": "grace.kim25@mail.com",
+    "foto": "https://api.dicebear.com/7.x/adventurer/svg?seed=Grace",
+    "status" : "Common"
+  }
+    ]
+}

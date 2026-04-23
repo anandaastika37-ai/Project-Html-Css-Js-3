@@ -1,0 +1,129 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --font-Roboto : "Roboto", sans-serif;
+}
+
+body{
+    background-color: rgb(20, 19, 19);
+    color: white;
+}
+
+.music-page{
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-music{
+    background-color: rgb(28, 26, 26);
+    border-radius: 5px;
+    border: 1px solid rgb(55, 54, 54);
+    padding: 10px;
+    width: 300px;
+    color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.thumnail > img{
+    border-radius: 5px;
+    border: 1px solid rgb(67, 67, 67);
+    width: 280px;
+    max-width: 280px;
+}
+
+.deskiption{
+    margin-top: 20px;
+    font-family: var(--font-Roboto);
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    width: 90%;
+}
+
+.deskiption > h4{
+    color: rgb(173, 169, 169);
+}
+
+.audio {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+
+.audio > input{
+    /* -webkit-appearance: none; */
+    width: 83%;
+    cursor: pointer;
+    border-radius: 20px;
+}
+.audio > input::-webkit-slider-runnable-track{
+    height: 5px;
+    border-radius: 10px;
+    background-color: rgb(152, 152, 152);
+    
+}
+.audio > input::-webkit-slider-thumb{
+    -webkit-appearance: none;
+    background-color: antiquewhite;
+    height: 10px;
+    margin-top: -5px;
+    width: 10px;
+    border-radius: 50%;
+    transition: 0.2s;
+}
+.audio > input:hover::-webkit-slider-thumb{
+    transform: scale(1.2);
+    background: #5a556e;
+}
+
+.control{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 15px;
+}
+
+.control > button{
+    background: none;
+    border: none;
+    color: whitesmoke;
+    font-size: 1.3rem;
+}
+.control > button:hover{
+    color: #c2c2c2;
+}
+
+.interaksi{
+    display: flex;
+    align-items: center;
+    width: 92%;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.interaksi > button{
+    background-color: #5a556e;
+    border: 1px rgb(172, 169, 169) solid;
+    border-radius: 7px;
+    color: #d9d7d7;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-bottom: 3px;
+    padding-top: 3px;
+    font-size: .7rem;
+}
+

@@ -1,0 +1,236 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    background: linear-gradient(to right , rgb(96, 157, 157) , rgb(133, 133, 229));
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100%;
+}
+
+.conten-container{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    font-family: "Roboto", sans-serif;
+    margin-top: 50px;
+    width: 100%;
+    
+}
+
+
+.start-card{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 360px;
+    height: 500px;
+    color: rgb(107, 80, 103);
+    border-radius: 5px;
+    padding-bottom: 10px;
+    padding: 10px;
+    border: 1px solid rgb(170, 91, 173);
+    box-shadow: 10px 10px 25px 1px rgba(60, 59, 59, 0.586);
+}
+.start-card > p {
+    width: 85%;
+    text-align: justify;
+    font-size: .8rem;
+    color: rgb(126, 125, 125);
+}
+
+.rules{
+    border: 1px rgb(184, 184, 184) solid;
+    padding: 10px;
+    border-radius: 15px;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+
+}
+.rules > h3{
+    text-align: center;
+    margin-bottom: 5px;
+    color: rgb(62, 58, 65);
+}
+.rule{
+    font-size: .8rem;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.rule > i{
+    color: rgb(165, 78, 247);
+    font-size: 1.2rem;
+}
+
+.rule > p{
+    margin-left: 10px;
+    color: rgb(77, 76, 76);
+    
+}
+
+.hastag{
+    width: 80%;
+    display: flex;
+    align-items: start;
+}
+
+.hastag > ul{
+  
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    list-style-type: none;
+    
+}
+
+.hastag > ul > li{
+    background-color: rgba(197, 137, 253, 0.311);
+    color: blueviolet;
+    padding: 5px 10px ;
+    border: 1px solid blueviolet;
+    border-radius: 4px;
+    font-size: .7rem;
+    margin: 5px;
+}
+
+.StartBtn{
+    color: white;
+    background-color: blueviolet;
+    padding: 5px 35px;
+    border: none;
+    border-radius: 4px;
+}
+.StartBtn:hover{
+    background-color: rgb(165, 129, 200);
+}
+
+.hidden{
+    display: none;
+}
+
+
+.card-quis{
+    background-color: white;
+    width: 550px;
+    height: 450px;
+    padding: 20px;
+    display: flex;
+    align-self: center;
+    justify-content: space-around;
+    gap: 10px;
+    flex-direction: column;
+}
+
+.thequis-container{
+    display: none;
+}
+
+.muncul{
+    display: flex;
+}
+
+.card-quis > h1{
+    color: rgb(95, 82, 107);
+}
+
+.poin{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: rgb(95, 35, 151);
+}
+
+.anwser > h4{
+    background-color: rgba(209, 169, 247, 0.723);
+    margin-top: 10px;
+    color: rgb(73, 16, 126);
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid rgb(72, 25, 116);
+    transition: .5s;
+}
+
+.anwser > h4:hover{
+    background-color: rgba(148, 67, 228, 0.723);
+    color: white;
+}
+
+.card-quis > button{
+    border: none;
+    background-color: brown;
+    padding: 10px;
+    color: white;
+    border-radius: 10px;
+}
+
+.card-quis > button:hover{
+    border: none;
+    background-color: rgb(206, 108, 108);
+    padding: 10px;
+    color: white;
+    border-radius: 10px;
+}
+
+.anwser h4.correct-answer{
+    background-color: rgba(107, 183, 97, 0.738);
+    border: 1px rgb(19, 149, 14) solid;
+}
+
+.anwser h4.wrong-answer{
+    background-color: rgba(160, 92, 92, 0.53);
+    border: 1px rgb(86, 7, 7) solid;
+}
+
+.result{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-around;
+    background-color: white;
+    padding: 20px;
+    width: 400px;
+    color: rgb(58, 57, 57);
+    height: 200px;
+    border-radius: 10px;
+}
+
+.result > h2{
+    font-size: 2rem;
+}
+
+.result > h1{
+    color: blueviolet;
+}
+
+.result > h4{
+    color: rgb(255, 115, 0);
+}
+
+
+.button{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80%;
+}
+
+.button > button{
+    background-color: red;
+    border: none;
+    border-radius: 3px;
+    padding: 5px 10px;
+    color: white;
+}

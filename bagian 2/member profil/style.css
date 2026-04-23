@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Inter", sans-serif;
+    background: linear-gradient( rgb(248, 229, 229) , rgb(252, 243, 243));
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+}
+
+
+.member-page{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+
+.card-profil{
+    background-color: white;
+    width: 400px;
+    height: 330px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+.img-profil{
+    border-radius: 5px;
+    background-color: rgb(76, 158, 230);
+    width: 98%;
+    height: 120px;
+    display: flex;
+    align-items: end;
+    padding: 10px;
+    position: relative;
+}
+
+.img-profil > img{
+    background-color: white;
+    border-radius: 50px;
+    border: 1px rgb(3, 0, 183) solid;
+}
+
+.VIP{
+    background-color: goldenrod;
+}
+
+.elit{
+    background-color: rgb(143, 68, 178);
+}
+.pro{
+    background-color: rgb(174, 41, 63);
+}
+
+.img-profil > h3{
+    position: absolute;
+    font-size: .8rem;
+    background-color: rgb(255, 254, 254);
+    color: rgb(110, 6, 142);
+    padding: 5px;
+    border-radius: 50px;
+    border: 1px rgb(20, 0, 147) solid;
+}
+
+.about-member{
+    width: 98%;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    margin-top: 20px;
+    color: gray;
+}
+.about-member > h2{
+    color: rgb(34, 34, 34);
+    font-size: 2rem;
+}
+
+.about-member > h5{
+    font-size: .6rem;
+    color: rgb(113, 42, 206);
+    background-color: rgba(139, 86, 188, 0.286);
+    border-radius: 5px;
+    border: 1px solid rgb(135, 30, 210);
+    padding: 5px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.about-member > h6{
+    color: rgb(153, 155, 157);
+    font-size: .8rem;
+}
+
+.about-member > h4{
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.about-member > h4 > i{
+    color: rgb(136, 70, 159);
+}
+
+.interation{
+    width: 98%;
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.interation > button{
+    padding: 5px;
+    background-color: rgb(86, 86, 205);
+    border: none;
+    color: white;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+
+.interation > i {
+    color: blue;
+    margin-left: 10px;
+}
